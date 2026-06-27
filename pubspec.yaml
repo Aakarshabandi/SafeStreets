@@ -1,0 +1,42 @@
+name: safejourney
+description: SafeJourney - Find Safe Route Flutter App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.13.6
+  firebase_auth: ^4.15.3
+  
+  # Maps & Location
+  google_maps_flutter: ^2.5.0
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # HTTP & Routes
+  http: ^1.1.2
+  google_polyline_algorithm: ^3.1.0
+  
+  # UI & State
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  intl: ^0.18.1
+  
+  # Share & Platform
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
